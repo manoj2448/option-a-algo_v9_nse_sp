@@ -301,7 +301,7 @@ with st.sidebar:
 
     st.header("3. V9 Asymmetric Rules")
     buy_adx_min = st.slider("V9-BUY Min ADX(14)", 24, 40, 32)
-    buy_vol_mult = st.slider("V9-BUY Min Volume Surge (x)", 0.6, 2.0, 0.90, step=0.05)
+    buy_vol_mult = st.slider("V9-BUY Min Volume Surge (x)", 0.2, 2.0, 0.90, step=0.05)
     buy_exit_mode = st.selectbox(
         "V9-BUY Exit Engine",
         [
@@ -312,7 +312,7 @@ with st.sidebar:
     )
 
     short_adx_min = st.slider("V9-SHORT Min ADX(14)", 26, 42, 34)
-    short_vol_mult = st.slider("V9-SHORT Min Volume Surge (x)", 0.8, 2.5, 1.40, step=0.05)
+    short_vol_mult = st.slider("V9-SHORT Min Volume Surge (x)", 0.2, 2.5, 1.40, step=0.05)
     short_exit_mode = st.selectbox(
         "V9-SHORT Exit Engine",
         [
